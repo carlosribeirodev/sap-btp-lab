@@ -36,7 +36,7 @@ ensaio. O README do código distingue testes reais e identidades simuladas.
 | BTP-CF-003 | Publicação de aplicações CAP com MTA | Cloud Foundry / CAP | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-003) | A definir | A publicar |
 | BTP-CF-004 | Serviços, bindings e configuração segura | Cloud Foundry / Serviços BTP | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-004) | A definir | A publicar |
 | BTP-CF-005 | Segurança: JWT, XSUAA e autorização de aplicações | Cloud Foundry / Security | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-005) | A definir | A publicar |
-| BTP-CF-006 | CAP com PostgreSQL no Cloud Foundry | Cloud Foundry / Dados | Publicado (código/guia) | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-006) | [Código](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/tree/b370c3de2f1760df396475a1c618a30d6100368c) | Em preparação |
+| BTP-CF-006 | CAP com PostgreSQL no Cloud Foundry | Cloud Foundry / Dados | Publicado (código/guia) | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-006) | [Código](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/tree/8f7775ed21e94626d700fd3614f9efccdb3995a4) | Em preparação |
 | BTP-CF-007 | Destination Service e Connectivity na prática | Cloud Foundry / Integração | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-007) | A definir | A publicar |
 | BTP-CF-008 | Observabilidade e troubleshooting | Cloud Foundry / Operação | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-008) | A definir | A publicar |
 | BTP-CF-009 | Escalabilidade, quotas e custos | Cloud Foundry / Scaling | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-009) | A definir | A publicar |

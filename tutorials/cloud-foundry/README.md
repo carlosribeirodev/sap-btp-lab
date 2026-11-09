@@ -83,16 +83,17 @@ O guia oficial de [CAP para Cloud Foundry](https://cap.cloud.sap/docs/guides/dep
 **CAP com PostgreSQL no Cloud Foundry: do modelo ao login.**
 
 - Status: código e guia publicados; vídeo em preparação.
-- Código reproduzível: [commit inicial](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/tree/b370c3de2f1760df396475a1c618a30d6100368c).
+- Código reproduzível: [commit do exemplo completo](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/tree/8f7775ed21e94626d700fd3614f9efccdb3995a4).
 - Guia: [README em inglês](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry#readme) e
   [procedimento Cloud Foundry](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/blob/main/cloud/README.md).
 - Escopo: instância PostgreSQL compartilhada, bancos/schemas separados, deployer
   CAP, runtime restrito, XSUAA e interface HTML/CSS/JavaScript com AppRouter.
 - Evidências: CRUD, isolamento SQL, 401/403 e testes de papéis CAP com identidades
   simuladas; limites registrados em [VALIDATION.md](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/blob/main/VALIDATION.md).
-- Material de gravação: [oito slides e roteiros](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/tree/main/docs/video/btp-cf-006).
-- Login de pessoa real e fluxo de navegador devem ser confirmados no ensaio.
-  Não apresentar a API de ativos como já publicada na nuvem.
+- Material de gravação: [dois slides principais e roteiros](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/tree/main/docs/video/btp-cf-006).
+- As APIs de solicitações e ativos e seus AppRouters estão publicados, com bancos
+  e acessos separados na mesma instância. Bloqueio cruzado foi validado nos dois
+  sentidos. Login de pessoa real e fluxo de navegador devem ser confirmados no ensaio.
 - HANA/HDI, evolução de modelo e MTA permanecem extensões futuras; não foram
   implementados apenas por constarem no planejamento original.
 
