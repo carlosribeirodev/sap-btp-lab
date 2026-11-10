@@ -83,7 +83,7 @@ O guia oficial de [CAP para Cloud Foundry](https://cap.cloud.sap/docs/guides/dep
 **CAP com PostgreSQL no Cloud Foundry: do modelo ao login.**
 
 - Status: código e guia publicados; vídeo em preparação.
-- Código reproduzível: [commit do exemplo completo](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/tree/82b6a9cd20f7b8016891daf38c623fde778fbda2).
+- Código reproduzível: [commit do exemplo completo](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/tree/02a84124891031fc2d24c6703324d32e5774b883).
 - Guia: [README em inglês](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry#readme) e
   [procedimento Cloud Foundry](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/blob/main/cloud/README.md).
 - Escopo: instância PostgreSQL compartilhada, bancos/schemas separados, deployer
