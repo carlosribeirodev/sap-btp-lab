@@ -54,9 +54,9 @@ Os repositórios do projeto serão mantidos na organização GitHub
 já possui código e guia públicos, com licença MIT e README em inglês.
 Este portal geral permanece local, sem remote configurado.
 
-O índice distingue os temas planejados do laboratório CAP já publicado. Os cinco
-slides principais e os roteiros estão no projeto de código; o deck anterior de
-oito slides também foi preservado. O vídeo ainda não
+O índice distingue os temas planejados do laboratório CAP já publicado. Slides,
+PowerPoint, roteiros e materiais de gravação ficam no repositório privado; o
+projeto público contém código e documentação de reprodução. O vídeo ainda não
 foi publicado. Ambiente, versões, custos, limites e limpeza estão documentados no
 exemplo. Disponibilidade de trials e serviços não é presumida.
 
