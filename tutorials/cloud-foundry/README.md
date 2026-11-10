@@ -90,7 +90,7 @@ O guia oficial de [CAP para Cloud Foundry](https://cap.cloud.sap/docs/guides/dep
   CAP, runtime restrito, Credential Store, XSUAA e interface HTML/CSS/JavaScript com AppRouter.
 - Evidências: CRUD, isolamento SQL, 401/403 e testes de papéis CAP com identidades
   simuladas; limites registrados em [VALIDATION.md](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/blob/main/VALIDATION.md).
-- Material de gravação: [quatro slides principais e roteiros](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/tree/main/docs/video/btp-cf-006).
+- Material de gravação: [cinco slides principais e roteiros](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/tree/main/docs/video/btp-cf-006).
 - As APIs de solicitações e ativos e seus AppRouters estão publicados, com bancos
   e acessos separados na mesma instância. Bloqueio cruzado foi validado nos dois
   sentidos. Login de pessoa real e fluxo de navegador devem ser confirmados no ensaio.
