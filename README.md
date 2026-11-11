@@ -21,6 +21,7 @@ são escritos em português brasileiro, preservando os termos técnicos em ingl�
 - [Planejamento da trilha Cloud Foundry](tutorials/cloud-foundry/README.md).
 - [AI/Automation: conteúdos com ou sem SAP](tutorials/ai-automation/README.md).
 - [Exemplos reproduzíveis](examples/README.md).
+- [Repositórios e estado das entregas](docs/repositories.md).
 - [Modelo reutilizável de tutorial](docs/templates/tutorial.md).
 - [Diretrizes de contribuição](docs/contributing.md).
 
@@ -52,6 +53,9 @@ Os repositórios do projeto serão mantidos na organização GitHub
 [carlosribeirodev](https://github.com/carlosribeirodev). O projeto
 [CAP + PostgreSQL no Cloud Foundry](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry)
 já possui código e guia públicos, com licença MIT e README em inglês.
+O [provisionador de infraestrutura](https://github.com/carlosribeirodev/sap-btp-infra)
+também está público, com licença MIT, catálogo PostgreSQL e CI por PR. Os dois
+projetos têm ciclos independentes; o deploy CAP pelo novo catálogo segue pendente.
 Este portal geral permanece local, sem remote configurado.
 
 O índice distingue os temas planejados do laboratório CAP já publicado. Slides,
@@ -73,4 +77,5 @@ exemplo. Disponibilidade de trials e serviços não é presumida.
 
 Consulte as [diretrizes de contribuição](docs/contributing.md). Use dados sintéticos
 e mantenha credenciais fora do Git. A licença do material e dos exemplos será
-escolhida antes da publicação deste portal. O projeto CAP independente usa MIT.
+escolhida antes da publicação deste portal. Os projetos independentes CAP e
+infraestrutura usam MIT.

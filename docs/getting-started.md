@@ -22,9 +22,17 @@ ser independentes de SAP, como automação de e-mail e Google Calendar com n8n e
 ## Primeiro laboratório disponível
 
 O [projeto CAP + PostgreSQL no Cloud Foundry](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry)
-possui README em inglês, guia local/cloud, licença MIT e materiais de vídeo em
-português. É um repositório independente: não exige este portal nem o checkout
-privado. Consulte as limitações de validação antes de reproduzir.
+possui README em inglês, guia local/cloud e licença MIT. Os materiais de gravação
+são privados e o vídeo ainda não foi publicado. O código funciona como um projeto
+independente; consulte suas limitações de validação antes de reproduzir.
+
+O [catálogo de infraestrutura PostgreSQL](https://github.com/carlosribeirodev/sap-btp-infra)
+é outro projeto público independente. Desenvolvedores autorizados usam clone,
+branch, push e PR para solicitar uma alocação; o CI executa plano offline e 39
+testes. A aplicação no BTP continua manual após revisão. O runtime e os manifests
+CAP ainda precisam ser adaptados, conforme a
+[tabela de compatibilidade](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/blob/main/docs/infrastructure-catalog.md).
+O [mapa dos repositórios](repositories.md) ajuda a escolher o guia correspondente.
 
 ## Organização dos materiais
 

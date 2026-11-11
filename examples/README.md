@@ -1,7 +1,15 @@
 # Exemplos reproduzíveis
 
-Este diretório está reservado para exemplos pequenos e independentes. Nenhuma
-aplicação, serviço ou integração foi implementada neste bootstrap.
+Este diretório está reservado para exemplos pequenos e independentes. Os exemplos
+implementados têm repositórios próprios:
+
+| Projeto | Conteúdo | Estado |
+| --- | --- | --- |
+| [CAP + PostgreSQL](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry) | Requests/Assets, reprodução local e receita cloud anterior. | Código/guia publicados; integração com catálogo pendente. |
+| [Infraestrutura BTP](https://github.com/carlosribeirodev/sap-btp-infra) | Catálogo PostgreSQL, provisionador e CI por PR. | 39 testes e main protegida; aplicação BTP manual. |
+
+O [mapa dos repositórios](../docs/repositories.md) diferencia a reprodução CAP
+independente do fluxo novo de pedidos. Nenhum exemplo precisa de checkout privado.
 
 Cada exemplo deverá incluir README com finalidade e ID do tutorial relacionado,
 arquitetura, pré-requisitos e versões testadas, execução, validação, limpeza, custos

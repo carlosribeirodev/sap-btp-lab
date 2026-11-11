@@ -1,8 +1,9 @@
 # Índice de conteúdos e vídeos
 
 O índice reúne planejamento e referências publicadas. O laboratório BTP-CF-006
-já tem código, guia de reprodução e materiais de gravação públicos. Os outros
-itens permanecem planejados; nenhum vídeo foi publicado nesta etapa.
+já tem código e guia públicos. O CI do catálogo PostgreSQL também foi publicado
+como parte de BTP-CF-010; a entrega automática permanece planejada. Materiais de
+gravação ficam privados e nenhum vídeo foi publicado nesta etapa.
 
 ## Primeira trilha — Kyma
 
@@ -26,8 +27,9 @@ Pré-requisitos didáticos serão indicados em cada tutorial.
 
 Planejamento baseado em uma aplicação CAP de Central de Solicitações, evoluindo
 da primeira publicação à integração e operação. BTP-CF-006 já possui implementação
-e evidências técnicas; login de pessoa real e roteiro devem ser confirmados no
-ensaio. O README do código distingue testes reais e identidades simuladas.
+e evidências técnicas da implantação anterior. O ambiente foi reinicializado para
+o catálogo; a integração e a nova entrega CAP permanecem pendentes. O
+[mapa dos repositórios](repositories.md) distingue essas etapas.
 
 | ID | Título | Categoria | Status | Planejamento | Código | Vídeo |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -40,7 +42,7 @@ ensaio. O README do código distingue testes reais e identidades simuladas.
 | BTP-CF-007 | Destination Service e Connectivity na prática | Cloud Foundry / Integração | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-007) | A definir | A publicar |
 | BTP-CF-008 | Observabilidade e troubleshooting | Cloud Foundry / Operação | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-008) | A definir | A publicar |
 | BTP-CF-009 | Escalabilidade, quotas e custos | Cloud Foundry / Scaling | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-009) | A definir | A publicar |
-| BTP-CF-010 | GitHub Actions, MTA e estratégias de deployment | Cloud Foundry / DevOps | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-010) | A definir | A publicar |
+| BTP-CF-010 | GitHub Actions, MTA e estratégias de deployment | Cloud Foundry / DevOps | CI publicado; CD planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-010) | [Infraestrutura](https://github.com/carlosribeirodev/sap-btp-infra/tree/7bb4fe170f9c998f95399069bd67fbb4d09c4c0c) | A publicar |
 | BTP-CF-011 | Workers, tasks e processamento assíncrono | Cloud Foundry / Event-driven | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-011) | A definir | A publicar |
 | BTP-CF-012 | AppRouter, HTML5 e SAP Build Work Zone | Cloud Foundry / UI | Planejado | [Trilha](../tutorials/cloud-foundry/README.md#btp-cf-012) | A definir | A publicar |
 
@@ -60,7 +62,7 @@ convenção de identificação do laboratório; não implica dependência técni
 
 | Categoria | Temas previstos | Situação |
 | --- | --- | --- |
-| Cloud Foundry | Aplicações CAP, serviços, integração e operação. | 12 temas; BTP-CF-006 com código/guia publicados. |
+| Cloud Foundry | Aplicações CAP, serviços, integração e operação. | BTP-CF-006 publicado; BTP-CF-010 com CI do catálogo, entrega pendente. |
 | CAP | Modelagem, desenvolvimento e persistência. | Backlog sem conteúdos publicados. |
 | Integration Suite | Cloud Integration, API Management e Event Mesh. | Backlog sem conteúdos publicados. |
 | ABAP Cloud | RAP, serviços e extensões. | Backlog sem conteúdos publicados. |

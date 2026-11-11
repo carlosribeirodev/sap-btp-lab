@@ -4,6 +4,11 @@ As contribuições serão organizadas conforme o projeto amadurecer. Este bootst
 prepara os critérios; repositório remoto, canais de discussão e licença ainda serão
 definidos pelo mantenedor.
 
+Essa pendência se refere ao portal geral. Os projetos públicos CAP e infraestrutura
+já têm remotos próprios e licença MIT; consultar o [mapa dos repositórios](repositories.md).
+Para solicitar PostgreSQL, usar o
+[guia de contribuição da infraestrutura](https://github.com/carlosribeirodev/sap-btp-infra/blob/main/CONTRIBUTING.md).
+
 ## Propostas e conteúdo
 
 Quando o repositório remoto estiver disponível, descreva a proposta em uma issue ou

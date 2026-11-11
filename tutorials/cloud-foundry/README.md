@@ -4,8 +4,9 @@ Trilha para construir, entregar e operar aplicações empresariais no SAP BTP Cl
 Foundry. O objetivo é conectar desenvolvimento CAP, serviços BTP, segurança,
 integração e operação por meio de demonstrações reproduzíveis.
 
-BTP-CF-006 já possui código/guia publicados e execução técnica registrada. Os
-outros conteúdos continuam planejados como tutoriais próprios. Os IDs não impõem
+BTP-CF-006 já possui código/guia publicados e execução técnica histórica registrada.
+BTP-CF-010 já conta com o CI público do catálogo; entrega automática e MTA seguem
+planejados. Os outros conteúdos continuam planejados como tutoriais próprios. Os IDs não impõem
 uma ordem obrigatória.
 Os tutoriais executáveis seguirão o [template](../../docs/templates/tutorial.md).
 
@@ -91,9 +92,11 @@ O guia oficial de [CAP para Cloud Foundry](https://cap.cloud.sap/docs/guides/dep
 - Evidências: CRUD, isolamento SQL, 401/403 e testes de papéis CAP com identidades
   simuladas; limites registrados em [VALIDATION.md](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/blob/main/VALIDATION.md).
 - Slides, PowerPoint e roteiros de gravação são mantidos no repositório privado.
-- As APIs de solicitações e ativos e seus AppRouters estão publicados, com bancos
-  e acessos separados na mesma instância. Bloqueio cruzado foi validado nos dois
-  sentidos. Login de pessoa real e fluxo de navegador devem ser confirmados no ensaio.
+- As APIs e seus AppRouters foram validados antes da reinicialização do ambiente.
+  A nova infraestrutura usa o [catálogo público](https://github.com/carlosribeirodev/sap-btp-infra);
+  os apps ainda precisam de adaptação e nova entrega. A
+  [compatibilidade de nomes](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry/blob/main/docs/infrastructure-catalog.md)
+  está documentada. O bloqueio cruzado anterior permanece como evidência histórica.
 - HANA/HDI, evolução de modelo e MTA permanecem extensões futuras; não foram
   implementados apenas por constarem no planejamento original.
 
@@ -139,7 +142,11 @@ O guia oficial de [CAP para Cloud Foundry](https://cap.cloud.sap/docs/guides/dep
   conforme as ferramentas e capacidades efetivamente disponíveis.
 - Considerar capacidade simultânea para versões antiga/nova, health checks e compatibilidade
   do esquema de dados. Rollback de código não desfaz automaticamente uma migração de banco.
-- Workflow executável e credenciais de pipeline serão preparados somente na etapa autorizada.
+- Já implementado: [catálogo e CI público](https://github.com/carlosribeirodev/sap-btp-infra),
+  com plano offline, 39 testes, branch/PR e main protegida por CI e CODEOWNER.
+- O merge executa somente CI. A aplicação do catálogo é manual; identidade técnica,
+  workflow de entrega, adaptação CAP e estratégias de deployment seguem pendentes.
+- [Guia para solicitar PostgreSQL](https://github.com/carlosribeirodev/sap-btp-infra/blob/main/CONTRIBUTING.md).
 
 Não há garantia de indisponibilidade zero em qualquer mudança. A comparação de
 estratégias partirá da documentação de [blue-green](https://docs.cloudfoundry.org/devguide/deploy-apps/blue-green.html)
@@ -189,9 +196,10 @@ entitlements, quotas, serviços, planos e custos. Trial, free tier e planos pago
 são equivalentes. Não presumir acesso a HANA Cloud, PostgreSQL, XSUAA, Destination,
 Autoscaler, Event Mesh ou Work Zone apenas por ter Cloud Foundry disponível.
 
-Versões das ferramentas, código, passos executáveis, validação, custos e limpeza
-ainda estão pendentes. Cada tutorial documentará os recursos criados, como removê-los
-e como confirmar o encerramento. Ainda não há recursos para limpar neste planejamento.
+Nos itens ainda planejados, versões, execução, validação, custos e limpeza serão
+documentados quando houver implementação. Para CAP e catálogo já publicados,
+seguir seus guias e limites atuais. O planejamento da trilha não autoriza criar ou
+limpar recursos de um ambiente existente.
 
 ## Referências de partida
 
