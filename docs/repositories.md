@@ -21,8 +21,10 @@ Seguir o [guia do solicitante](https://github.com/carlosribeirodev/sap-btp-infra
 
 O merge executa somente CI. Um operador autenticado aplica o catálogo revisado.
 Identidade técnica e workflow de entrega automática permanecem pendentes. Os
-controles de main também se aplicam aos administradores; o autor não pode aprovar
-a própria PR.
+controles de CI e de integridade da main também se aplicam aos administradores.
+Somente admins podem dispensar revisão no merge de uma PR, inclusive própria;
+o GitHub não permite registrar aprovação formal pelo próprio autor. Não admins
+continuam exigindo aprovação de CODEOWNER.
 
 ## Executar os apps CAP
 
