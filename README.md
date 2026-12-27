@@ -56,7 +56,9 @@ já possui código e guia públicos, com licença MIT e README em inglês.
 O [provisionador de infraestrutura](https://github.com/carlosribeirodev/sap-btp-infra)
 também está público, com licença MIT, catálogo PostgreSQL e CI por PR. Os dois
 projetos têm ciclos independentes; o deploy CAP pelo novo catálogo segue pendente.
-Este portal geral permanece local, sem remote configurado.
+Este portal geral está publicado em
+[carlosribeirodev/sap-btp-lab](https://github.com/carlosribeirodev/sap-btp-lab),
+com licença MIT.
 
 O índice distingue os temas planejados do laboratório CAP já publicado. Slides,
 PowerPoint, roteiros e materiais de gravação ficam no repositório privado; o
@@ -76,6 +78,5 @@ exemplo. Disponibilidade de trials e serviços não é presumida.
 ## Participação e uso
 
 Consulte as [diretrizes de contribuição](docs/contributing.md). Use dados sintéticos
-e mantenha credenciais fora do Git. A licença do material e dos exemplos será
-escolhida antes da publicação deste portal. Os projetos independentes CAP e
-infraestrutura usam MIT.
+e mantenha credenciais fora do Git. Este portal e os projetos independentes CAP e
+infraestrutura usam a [licença MIT](LICENSE).

@@ -1,11 +1,11 @@
 # Diretrizes de contribuição
 
-As contribuições serão organizadas conforme o projeto amadurecer. Este bootstrap
-prepara os critérios; repositório remoto, canais de discussão e licença ainda serão
-definidos pelo mantenedor.
+As contribuições serão organizadas conforme o projeto amadurecer. Este portal
+está publicado em [carlosribeirodev/sap-btp-lab](https://github.com/carlosribeirodev/sap-btp-lab)
+com licença MIT; canais de discussão ainda serão definidos pelo mantenedor.
 
-Essa pendência se refere ao portal geral. Os projetos públicos CAP e infraestrutura
-já têm remotos próprios e licença MIT; consultar o [mapa dos repositórios](repositories.md).
+Os projetos públicos CAP e infraestrutura também têm remotos próprios e licença MIT;
+consultar o [mapa dos repositórios](repositories.md).
 Para solicitar PostgreSQL, usar o
 [guia de contribuição da infraestrutura](https://github.com/carlosribeirodev/sap-btp-infra/blob/main/CONTRIBUTING.md).
 
@@ -47,5 +47,5 @@ Se suspeitar de uma exposição, não reproduza o segredo em issue pública. Um 
 privado de contato será definido antes da abertura das contribuições. Use dados
 fictícios para demonstrar problemas.
 
-A licença será escolhida antes da publicação. Uma política de contribuição e uso
-mais detalhada poderá ser adicionada depois dessa decisão.
+Este portal usa a [licença MIT](../LICENSE). Uma política de contribuição e uso
+mais detalhada poderá ser adicionada conforme o projeto evoluir.

@@ -1,15 +1,17 @@
 # Repositórios e estado das entregas
 
 Os exemplos educacionais são publicados em projetos independentes da organização
-[carlosribeirodev](https://github.com/carlosribeirodev). Este portal reúne os links;
-seu próprio checkout permanece local e sem remote configurado.
+[carlosribeirodev](https://github.com/carlosribeirodev). Este portal reúne os links
+e está publicado em
+[sap-btp-lab](https://github.com/carlosribeirodev/sap-btp-lab).
 
 | Projeto público | Fonte do conteúdo | Estado |
 | --- | --- | --- |
+| [sap-btp-lab](https://github.com/carlosribeirodev/sap-btp-lab) | Portal central, índice de conteúdos, tutoriais e templates. | Publicado, licença MIT. |
 | [sap-cap-postgres-cloud-foundry](https://github.com/carlosribeirodev/sap-cap-postgres-cloud-foundry) | Código Requests/Assets, modelo CAP, UI e reprodução independente. | Código e guias publicados; deploy anterior registrado como histórico. |
 | [sap-btp-infra](https://github.com/carlosribeirodev/sap-btp-infra) | Catálogo ativo, políticas, provisionador PostgreSQL e CI. | Solicitação por branch/PR, 39 testes e main protegida; aplicação BTP manual. |
 
-Ambos têm licença MIT. A licença deste portal será definida antes de sua publicação.
+Todos têm licença MIT.
 Slides, PowerPoint e roteiros de gravação não fazem parte dos repositórios públicos.
 
 ## Solicitar PostgreSQL
